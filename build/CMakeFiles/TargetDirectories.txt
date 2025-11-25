@@ -1,0 +1,3 @@
+/home/jay/Jaylearning_1/build/CMakeFiles/shape_demo.dir
+/home/jay/Jaylearning_1/build/CMakeFiles/edit_cache.dir
+/home/jay/Jaylearning_1/build/CMakeFiles/rebuild_cache.dir
